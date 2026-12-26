@@ -1,42 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="254" viewBox="0 0 1200 254">
-<title>Jainam Shah | Cybersecurity and Python</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310">
+<title>Jainam Shah | Computer Engineering</title>
 <defs>
- <linearGradient id="bg"><stop stop-color="#091426"/><stop offset="1" stop-color="#10364b"/></linearGradient>
- <linearGradient id="wave"><stop stop-color="#64eaff" stop-opacity="0"/><stop offset=".42" stop-color="#5affdc"/><stop offset="1" stop-color="#719aff"/></linearGradient>
- <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.4" fill="#a9edff" opacity=".22"/></pattern>
- <clipPath id="edge"><rect width="1200" height="254" rx="22"/></clipPath>
-</defs>
-<g clip-path="url(#edge)">
- <rect width="1200" height="254" fill="url(#bg)"/>
- <rect x="648" width="552" height="254" fill="url(#dots)"/>
- <g fill="none" stroke="url(#wave)" stroke-width="2">
-  <path d="M560 92 C730 -30 760 360 908 126 S1100 50 1240 75" opacity="0.34"/>
-  <path d="M560 96 C730 -16 760 348 908 123 S1100 65 1240 79" opacity="0.37"/>
-  <path d="M560 100 C730 -2 760 336 908 120 S1100 80 1240 83" opacity="0.39"/>
-  <path d="M560 104 C730 12 760 324 908 117 S1100 95 1240 87" opacity="0.42"/>
-  <path d="M560 108 C730 26 760 312 908 114 S1100 110 1240 91" opacity="0.44"/>
-  <path d="M560 112 C730 40 760 300 908 111 S1100 125 1240 95" opacity="0.47"/>
-  <path d="M560 116 C730 54 760 288 908 108 S1100 140 1240 99" opacity="0.49"/>
-  <path d="M560 120 C730 68 760 276 908 105 S1100 155 1240 103" opacity="0.52"/>
-  <path d="M560 124 C730 82 760 264 908 102 S1100 170 1240 107" opacity="0.54"/>
-  <path d="M560 128 C730 96 760 252 908 99 S1100 185 1240 111" opacity="0.57"/>
-  <path d="M560 132 C730 110 760 240 908 96 S1100 200 1240 115" opacity="0.59"/>
-  <path d="M560 136 C730 124 760 228 908 93 S1100 215 1240 119" opacity="0.61"/>
-  <path d="M560 140 C730 138 760 216 908 90 S1100 230 1240 123" opacity="0.64"/>
-  <path d="M560 144 C730 152 760 204 908 87 S1100 245 1240 127" opacity="0.67"/>
-  <path d="M560 148 C730 166 760 192 908 84 S1100 260 1240 131" opacity="0.69"/>
-  <path d="M560 152 C730 180 760 180 908 81 S1100 275 1240 135" opacity="0.72"/>
-  <path d="M560 156 C730 194 760 168 908 78 S1100 290 1240 139" opacity="0.74"/>
-  <path d="M560 160 C730 208 760 156 908 75 S1100 305 1240 143" opacity="0.77"/>
-  <path d="M560 164 C730 222 760 144 908 72 S1100 320 1240 147" opacity="0.79"/>
-  <path d="M560 168 C730 236 760 132 908 69 S1100 335 1240 151" opacity="0.82"/>
-  <path d="M560 172 C730 250 760 120 908 66 S1100 350 1240 155" opacity="0.84"/>
-  <path d="M560 176 C730 264 760 108 908 63 S1100 365 1240 159" opacity="0.86"/>
-  <path d="M560 180 C730 278 760 96 908 60 S1100 380 1240 163" opacity="0.89"/>
-  <path d="M560 184 C730 292 760 84 908 57 S1100 395 1240 167" opacity="0.92"/>
+ <linearGradient id="base" x2="1" y2=".45"><stop stop-color="#080f21"/><stop offset="1" stop-color="#17234d"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#056c9e" stop-opacity=".85"/><stop offset="1" stop-color="#092153" stop-opacity="0"/></radialGradient>
+ <linearGradient id="rim"><stop stop-color="#73fff2"/><stop offset=".55" stop-color="#67ceff"/><stop offset="1" stop-color="#ba99ff"/></linearGradient>
+ <linearGradient id="face" x2=".9" y2=".4"><stop stop-color="#146578"/><stop offset="1" stop-color="#293772"/></linearGradient>
+ <pattern id="grid" width="64" height="36" patternUnits="userSpaceOnUse"><path d="M0 18 32 0 64 18 32 36Z" stroke="#86ceff" fill="none" opacity=".12"/></pattern>
+ <clipPath id="frame"><rect width="1200" height="310" rx="22"/></clipPath>
+ <g id="traces" stroke="#67dbe7" stroke-width="2" fill="none">
+  <path d="M-85 0 -173 -50h-62l-96 -54 M-70 -10 -171 -67h-44l-152 -86 M-54 -20 -236 -123v-65 M-36 -31 -162 -102v-33l-121 -68 M-18 -41 -112 -94v-66" opacity=".62"/>
+  <g fill="#a2fbff" stroke="none"><circle cx="-235" cy="-50" r="4"/><circle cx="-171" cy="-67" r="3"/><circle cx="-236" cy="-123" r="4"/><circle cx="-112" cy="-94" r="3"/></g>
  </g>
- <path d="M64 54h78" stroke="#68f2dc" stroke-width="7" stroke-linecap="round"/>
- <text x="58" y="145" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="86" letter-spacing="-3" fill="#f4faff">Jainam Shah</text>
- <text x="63" y="201" font-family="Consolas,monospace" font-size="30" letter-spacing="3" fill="#7bf5df">CYBERSECURITY + PYTHON</text>
+ <g id="chip" stroke="url(#rim)" stroke-width="2.5" stroke-linejoin="round">
+  <path d="M-145 0v15L0 97l145 -82V0" fill="#101935"/>
+  <path d="M-145 0 0 -82 145 0 0 82Z" fill="url(#face)"/>
+  <path d="M0 82v15"/>
+ </g>
+</defs>
+<g clip-path="url(#frame)">
+ <rect width="1200" height="310" fill="url(#base)"/>
+ <ellipse cx="940" cy="155" rx="380" ry="295" fill="url(#light)"/>
+ <rect x="640" width="560" height="310" fill="url(#grid)"/>
+ <g transform="translate(932 162)">
+  <use href="#traces"/><use href="#traces" transform="scale(-1 1)"/><use href="#traces" transform="scale(1 -1)"/><use href="#traces" transform="scale(-1 -1)"/>
+  <use href="#chip" y="33" opacity=".62"/><use href="#chip" y="1"/><use href="#chip" y="-31"/>
+  <path d="M-117 -31 0 -97 117 -31 0 35Z" stroke="#7ae6ff" stroke-width="1.5" fill="#0b2345"/>
+  <path d="M-30 -49 -57 -31 -30 -13 M30 -49 57 -31 30 -13 M11 -58 -11 -4" stroke="#a6fff3" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+ </g>
+ <g font-family="Segoe UI,Arial,sans-serif">
+  <path d="M64 69h45" stroke="#6aefda" stroke-width="5"/>
+  <text x="126" y="78" fill="#8af3e3" font-weight="600" font-size="26" letter-spacing="4">COMPUTER ENGINEERING</text>
+  <text x="58" y="181" font-weight="700" font-size="94" letter-spacing="-3" fill="#f5f9ff">Jainam Shah</text>
+  <text x="64" y="242" font-size="29" fill="#d0e0fa">Software <tspan fill="#65efde"> / </tspan> Cloud <tspan fill="#65efde"> / </tspan> Cybersecurity</text>
+ </g>
 </g>
 </svg>
