@@ -4,7 +4,7 @@ I’m Jainam, a computer engineering graduate with an interest in software devel
 
 I use Python to build applications and SQL to explore data. My recent projects focus on web security.
 
-[LinkedIn](https://www.linkedin.com/in/jainam-shah-863054269) · [Email](mailto:jainam2711s@gmail.com) · [X](https://x.com/Jainam1182)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgZmlsbD0id2hpdGUiIHg9IjEiIHk9IjEiIHdpZHRoPSIyMiIgaGVpZ2h0PSIyMiIgcng9IjMiLz48Y2lyY2xlIGZpbGw9IiMwQTY2QzIiIGN4PSI2LjUiIGN5PSI3IiByPSIxLjgiLz48cGF0aCBmaWxsPSIjMEE2NkMyIiBkPSJNNSAxMGgzdjlINXpNMTAgMTBoM3YxLjNDMTUgOC41IDIwIDkgMjAgMTR2NWgtM3YtNXEwLTMuNC0yLjctMlExMyAxMi41IDEzIDE0djVoLTN6Ii8%2BPC9zdmc%2B)](https://www.linkedin.com/in/jainam-shah-863054269) [![Email](https://img.shields.io/badge/Email-B63243?style=flat&logo=gmail&logoColor=white)](mailto:jainam2711s@gmail.com) [![X](https://img.shields.io/badge/X%20Profile-24292F?style=flat&logo=x&logoColor=white)](https://x.com/Jainam1182)
 
 ## Selected projects
 
