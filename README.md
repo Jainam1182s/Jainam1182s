@@ -1,4 +1,4 @@
-![Jainam Shah — Computer Engineering · Software, Cloud and Cybersecurity](profile-banner.svg)
+![Jainam Shah — Computer Engineering · Software, Cloud and Cybersecurity](https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/eba814bf6d5dce83e68c032035b984e346d5a6b6/profile-banner.svg)
 
 I’m Jainam, a computer engineering graduate with an interest in software development, cybersecurity and cloud computing. I enjoy breaking a problem down into smaller pieces, writing code and figuring out why it behaves the way it does.
 
