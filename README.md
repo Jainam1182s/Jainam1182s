@@ -8,18 +8,22 @@ I use Python to build applications and SQL to explore data. My recent projects f
 
 ## Selected projects
 
-### [Web Log Analyzer](https://github.com/Jainam1182s/Python-Web-Log-Analyzer)
+### Web Log Analyzer
 
-A dashboard that connects each alert to the log entries behind it. The local version runs 40 checks and exports findings as PDF, JSON or CSV.
+[![View Web Log Analyzer repository](https://img.shields.io/badge/View%20repository-334155?style=flat&logo=github&logoColor=white)](https://github.com/Jainam1182s/Python-Web-Log-Analyzer) [![Open Web Log Analyzer live demo](https://img.shields.io/badge/Live%20demo-087F70?style=flat&logo=githubpages&logoColor=white)](https://jainam1182s.github.io/Python-Web-Log-Analyzer/)
 
-The original project uses **PostgreSQL**. The local demo uses **SQLite** so it can run without a separate database server.
+Trace suspicious sign-ins and web requests back to the events behind each alert. The local dashboard runs **40 checks** and exports findings as PDF, JSON or CSV.
 
-> **[Try the live demo →](https://jainam1182s.github.io/Python-Web-Log-Analyzer/)**  
-> In **SOC Simulation**, open **Mixed sample** and select **Success after failures**. Follow three failed attempts to a successful sign-in, then shorten the detection window to see how the alert changes. All demo records are synthetic.
+The original project uses **PostgreSQL**. The local demo uses **SQLite** and runs without a separate database server.
 
-### [Web Vulnerability Scanner](https://github.com/Jainam1182s/Python-Web-Vulnerability-Scanner)
+> **Try an investigation**  
+> In **SOC Simulation → Mixed sample**, select **Success after failures**. Follow three failed sign-ins to a successful one, then shorten the detection window to see how the alert changes. The demo uses synthetic data.
 
-A modular Python project for authorized web security testing. It checks for missing HTTP security headers and groups findings in a color-coded terminal report.
+### Web Vulnerability Scanner
+
+[![View Web Vulnerability Scanner repository](https://img.shields.io/badge/View%20repository-334155?style=flat&logo=github&logoColor=white)](https://github.com/Jainam1182s/Python-Web-Vulnerability-Scanner)
+
+A modular Python tool for authorized web security reviews. It flags missing HTTP security headers and groups findings in a color-coded terminal report.
 
 ## Background
 
