@@ -12,6 +12,8 @@ I use Python to build applications and SQL to explore data. My recent projects f
 
 A dashboard that connects each alert to the log entries behind it. The local version runs 40 checks and exports findings as PDF, JSON or CSV.
 
+The original project uses **PostgreSQL**. The local demo uses **SQLite** so it can run without a separate database server.
+
 > **[Try the live demo →](https://jainam1182s.github.io/Python-Web-Log-Analyzer/)**  
 > In **SOC Simulation**, open **Mixed sample** and select **Success after failures**. Follow three failed attempts to a successful sign-in, then shorten the detection window to see how the alert changes. All demo records are synthetic.
 
