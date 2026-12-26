@@ -27,7 +27,10 @@ A modular Python tool for authorized web security reviews. It flags missing HTTP
 
 ## Background
 
-I studied computer engineering at [Drs. Kiran and Pallavi Patel Global University](https://www.kpgu.ac.in/) in Vadodara.
+**Computer Engineering Graduate**  
+Drs. Kiran & Pallavi Patel Global University · Vadodara, Gujarat, India
+
+[![Visit the KPGU website](https://img.shields.io/badge/KPGU-University%20website-087F70?style=flat&labelColor=334155&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDggMTIgMiAyNCA4IDEyIDE0Wk01IDEyLjUgMTIgMTYgMTkgMTIuNVYxOFExMiAyMyA1IDE4WiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMS44IiBkPSJNMjIgOFYxOCIvPjwvc3ZnPg%3D%3D)](https://www.kpgu.ac.in/)
 
 ## Tools I use
 
