@@ -1,8 +1,10 @@
 ![Jainam Shah — Cybersecurity · Web Security, Log Analysis and Detection](https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/a9efac26e0e3a50117d9f04315c9d41b7b55a989/profile-banner.svg)
 
-I’m Jainam, a computer engineering graduate with an interest in software development, cybersecurity and cloud computing. I enjoy breaking a problem down into smaller pieces, writing code and figuring out why it behaves the way it does.
+## About Me
 
-I use Python to build applications and SQL to explore data. My recent projects focus on web security.
+I’m **Jainam Shah**, a computer engineering graduate interested in software development, cloud computing and cybersecurity.
+
+I build applications with **Python** and use **SQL** to explore data. I especially enjoy tracing unexpected behavior back to its cause, whether I’m debugging code or investigating a suspicious sign-in.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgZmlsbD0id2hpdGUiIHg9IjEiIHk9IjEiIHdpZHRoPSIyMiIgaGVpZ2h0PSIyMiIgcng9IjMiLz48Y2lyY2xlIGZpbGw9IiMwQTY2QzIiIGN4PSI2LjUiIGN5PSI3IiByPSIxLjgiLz48cGF0aCBmaWxsPSIjMEE2NkMyIiBkPSJNNSAxMGgzdjlINXpNMTAgMTBoM3YxLjNDMTUgOC41IDIwIDkgMjAgMTR2NWgtM3YtNXEwLTMuNC0yLjctMlExMyAxMi41IDEzIDE0djVoLTN6Ii8%2BPC9zdmc%2B)](https://www.linkedin.com/in/jainam-shah-863054269) [![Email](https://img.shields.io/badge/Email-B63243?style=flat&logo=gmail&logoColor=white)](mailto:jainam2711s@gmail.com) [![X](https://img.shields.io/badge/X%20Profile-24292F?style=flat&logo=x&logoColor=white)](https://x.com/Jainam1182)
 
