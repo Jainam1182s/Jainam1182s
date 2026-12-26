@@ -1,31 +1,24 @@
-# Jainam Shah&nbsp;<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Mario_Hello_Big.gif" width="30px">
+![Jainam Shah — Cybersecurity and Python](profile-banner.svg)
 
-### <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="29px"> Hello world!&nbsp;<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Earth.gif" width="24px">
+I build Python tools to investigate suspicious sign-ins and review web application security. I’m especially interested in what happens **after an alert**. Which events triggered it, and what should an analyst check next?
 
-<p>
-  <em>
-    I am graduate from <a href="https://www.kpgu.ac.in/"> <b>Drs. Kiran and Pallavi Patel Global University</b>, Vadoadra</a>. <br>
-    A budding <b>Computer Engineer</b> <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Developer.gif" width="30px"> and a <b>Cyber security Enthusiast,</b>&nbsp;<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Designer.gif" width="36px"><br>who is <b>obsessed</b>
-    with the idea of <b>improving</b> himself and wants a <b>platform</b> to 
-    <b>grow.</b> <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Rocket.gif" width="18px">
-  </em>  
-</p>
-<br>
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-  <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> 
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-</p>
+[LinkedIn](https://www.linkedin.com/in/jainam-shah-863054269) · [Email](mailto:jainam2711s@gmail.com) · [X](https://x.com/Jainam1182)
 
-<h3 align="left">Connect with me:</h3>
-  <a href="www.linkedin.com/in/jainamshah1182">
-    <img align="left" alt="Jainam Shah | Linkedin" width="24px" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Linkedin.svg" />
-  </a>
-  <a href="https://https://twitter.com/Jainam1182">
-    <img align="left" alt="Jainam Shah | Twitter" width="26px" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Twitter.svg" />
-  </a>
-  <a href="mailto:jainam2711s@gmail.com">
-    <img align="left" alt="Jainam Shah | Gmail" width="26px" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Gmail.svg" />
-  </a>
+## Selected projects
 
+### [Web Log Analyzer](https://github.com/Jainam1182s/Python-Web-Log-Analyzer)
+
+A dashboard that connects each alert to the log entries behind it. The local version runs 40 checks and exports findings as PDF, JSON or CSV.
+
+> **[Try the live demo →](https://jainam1182s.github.io/Python-Web-Log-Analyzer/)**  
+> In **SOC Simulation**, open **Mixed sample** and select **Success after failures**. Follow three failed attempts to a successful sign-in, then shorten the detection window to see how the alert changes. All demo records are synthetic.
+
+### [Web Vulnerability Scanner](https://github.com/Jainam1182s/Python-Web-Vulnerability-Scanner)
+
+A modular Python project for authorized web security testing. It checks for missing HTTP security headers and groups findings in a color-coded terminal report.
+
+## Background
+
+I studied computer engineering at [Drs. Kiran and Pallavi Patel Global University](https://www.kpgu.ac.in/) in Vadodara.
+
+**Tools I use** &nbsp; `Python` `Streamlit` `PostgreSQL` `MySQL` `Google Cloud`
