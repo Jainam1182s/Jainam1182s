@@ -4,7 +4,7 @@
 
 ## 👋 About Me
 
-I’m **Jainam Shah**, a computer engineering graduate interested in software development, cloud computing and cybersecurity.
+I’m **Jainam Shah**, a Computer Science and Engineering graduate  interested in Cyber Security, Cryptography and Cloud Security. I work with Cyber Security Tools, Python and SQL.
 
 I build applications with **Python** and use **SQL** to explore data. I especially enjoy tracing unexpected behavior back to its cause, whether I’m debugging code or investigating a suspicious sign-in.
 
