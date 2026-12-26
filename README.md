@@ -1,6 +1,8 @@
 ![Jainam Shah — Cybersecurity and Python](profile-banner.svg)
 
-I build Python tools to investigate suspicious sign-ins and review web application security. I’m especially interested in what happens **after an alert**. Which events triggered it, and what should an analyst check next?
+I’m Jainam, a computer engineering graduate with an interest in software development, cybersecurity and cloud computing. I enjoy breaking a problem down into smaller pieces, writing code and figuring out why it behaves the way it does.
+
+I work with C, C++ and Python, and use SQL to explore and organize data. My recent projects bring those interests together in web security.
 
 [LinkedIn](https://www.linkedin.com/in/jainam-shah-863054269) · [Email](mailto:jainam2711s@gmail.com) · [X](https://x.com/Jainam1182)
 
@@ -21,4 +23,4 @@ A modular Python project for authorized web security testing. It checks for miss
 
 I studied computer engineering at [Drs. Kiran and Pallavi Patel Global University](https://www.kpgu.ac.in/) in Vadodara.
 
-**Tools I use** &nbsp; `Python` `Streamlit` `PostgreSQL` `MySQL` `Google Cloud`
+**Tools I use** &nbsp; `C` `C++` `Python` `SQL` `Streamlit` `PostgreSQL` `MySQL` `Google Cloud`
