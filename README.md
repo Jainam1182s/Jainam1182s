@@ -25,4 +25,6 @@ A modular Python project for authorized web security testing. It checks for miss
 
 I studied computer engineering at [Drs. Kiran and Pallavi Patel Global University](https://www.kpgu.ac.in/) in Vadodara.
 
-**Tools I use** &nbsp; `Python` `SQL` `Streamlit` `PostgreSQL` `MySQL` `Google Cloud`
+## Tools I use
+
+![Python](https://img.shields.io/badge/Python-306998?style=flat&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-53488D?style=flat) ![Streamlit](https://img.shields.io/badge/Streamlit-B63243?style=flat&logo=streamlit&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-086477?style=flat&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-005E87?style=flat&logo=mysql&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-265DB8?style=flat&logo=googlecloud&logoColor=white)
