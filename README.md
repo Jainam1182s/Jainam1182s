@@ -1,8 +1,8 @@
-![Jainam Shah — Cybersecurity · Web Security, Log Analysis and Detection](https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/4419ee9480967e84e363fcf9c6e7f58fb811dc15/profile-banner.svg)
+![Jainam Shah — Cybersecurity · Web Security, Log Analysis and Detection](https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/profile-wrapped.svg#cover)
 
 <a name="about-me"></a>
 
-## <img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/section-icons.svg#about" width="28" height="28" alt="" align="absmiddle"> About Me
+## <img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/wrapped-headings.svg#about" width="100%" alt="About Me">
 
 I’m **Jainam Shah**, a Computer Science and Engineering graduate  interested in Cyber Security, Cryptography and Cloud Security. I work with Cyber Security Tools, Python and SQL.
 
@@ -12,11 +12,13 @@ I build applications with **Python** and use **SQL** to explore data. I especial
 
 <a name="selected-projects"></a>
 
-## <img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/section-icons.svg#projects" width="28" height="28" alt="" align="absmiddle"> Selected projects
+## <img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/wrapped-headings.svg#projects" width="100%" alt="Selected projects">
+
+![Two security projects · Web Log Analyzer runs 40 local checks and supports three export formats](https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/profile-wrapped.svg#recap)
 
 <a name="web-log-analyzer"></a>
 
-### <img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/section-icons.svg#logs" width="23" height="23" alt="" align="absmiddle"> Web Log Analyzer
+### <img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/wrapped-headings.svg#logs" width="100%" alt="Web Log Analyzer">
 
 [<img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/motion-badges.svg#repo" alt="View Web Log Analyzer repository" width="148">](https://github.com/Jainam1182s/Python-Web-Log-Analyzer) [<img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/motion-badges.svg#demo" alt="Open Web Log Analyzer live demo" width="148">](https://jainam1182s.github.io/Python-Web-Log-Analyzer/)
 
@@ -29,7 +31,7 @@ The original project uses **PostgreSQL**. The local demo uses **SQLite** and run
 
 <a name="web-vulnerability-scanner"></a>
 
-### <img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/section-icons.svg#shield" width="23" height="23" alt="" align="absmiddle"> Web Vulnerability Scanner
+### <img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/wrapped-headings.svg#shield" width="100%" alt="Web Vulnerability Scanner">
 
 [<img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/motion-badges.svg#repo" alt="View Web Vulnerability Scanner repository" width="148">](https://github.com/Jainam1182s/Python-Web-Vulnerability-Scanner)
 
@@ -37,7 +39,7 @@ A modular Python tool for authorized web security reviews. It flags missing HTTP
 
 <a name="background"></a>
 
-## <img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/section-icons.svg#school" width="28" height="28" alt="" align="absmiddle"> Background
+## <img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/wrapped-headings.svg#school" width="100%" alt="Background">
 
 **Computer Engineering Graduate**  
 Drs. Kiran & Pallavi Patel Global University · Vadodara, Gujarat, India
@@ -46,7 +48,7 @@ Drs. Kiran & Pallavi Patel Global University · Vadodara, Gujarat, India
 
 <a name="tools-i-use"></a>
 
-## <img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/section-icons.svg#tools" width="28" height="28" alt="" align="absmiddle"> Tools I use
+## <img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/wrapped-headings.svg#tools" width="100%" alt="Tools I use">
 
 <img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/motion-badges.svg#python" alt="Python" width="124"> <img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/motion-badges.svg#sql" alt="SQL" width="124"> <img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/motion-badges.svg#streamlit" alt="Streamlit" width="124">
 
