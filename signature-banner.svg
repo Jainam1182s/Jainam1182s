@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310">
+<title>Jainam Shah | Cybersecurity</title>
+<style>
+  .packet { opacity: 0; }
+  @keyframes flow { from { stroke-dashoffset: 36; } to { stroke-dashoffset: 396; } }
+  @keyframes sweep { to { stroke-dashoffset: -446.1; } }
+  @keyframes shimmer { 0%,100% { opacity: .65; } 50% { opacity: 1; } }
+  @keyframes radar { to {transform:rotate(360deg)} }
+  @media (prefers-reduced-motion: no-preference) {
+    .packet { opacity: .95; animation: flow 5.8s linear infinite; }
+    .radar { animation: radar 14s linear infinite; }
+    .orbit { animation: sweep 13s linear infinite; }
+    .aura { animation: shimmer 8s ease-in-out infinite; }
+  }
+</style>
+<defs>
+ <linearGradient id="bg" x2="1" y2=".45"><stop stop-color="#081529"/><stop offset="1" stop-color="#102d4c"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#087fa0" stop-opacity=".84"/><stop offset="1" stop-color="#062543" stop-opacity="0"/></radialGradient>
+ <linearGradient id="edge" x2=".8" y2="1"><stop stop-color="#caffff"/><stop offset=".44" stop-color="#54ffda"/><stop offset="1" stop-color="#4999ff"/></linearGradient>
+ <linearGradient id="glass" x2=".35" y2="1"><stop stop-color="#145a77"/><stop offset="1" stop-color="#071832"/></linearGradient>
+ <clipPath id="frame"><rect width="1200" height="310" rx="22"/></clipPath>
+ <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.2" fill="#92d7ff" opacity=".16"/></pattern>
+ <g id="net" stroke="#5bcaed" stroke-width="1.6">
+  <path d="M-64 -56 -171 -56 -226 -111 -310 -111 M-76 -30 -200 -30 -241 -71 -345 -71 M-65 0H-323 M-70 34H-165L-219 88H-300 M-51 63H-137L-213 139H-325" fill="none" opacity=".4"/>
+  <g fill="none" stroke="#87ffed" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="17 343">
+   <path class="packet" style="animation-delay:-1.1s" d="M-64 -56 -171 -56 -226 -111 -310 -111"/>
+   <path class="packet" style="animation-delay:-3.1s" d="M-76 -30 -200 -30 -241 -71 -345 -71"/>
+   <path class="packet" style="animation-delay:-0.2s" d="M-65 0H-323"/>
+   <path class="packet" style="animation-delay:-2.3s" d="M-70 34H-165L-219 88H-300"/>
+   <path class="packet" style="animation-delay:-3.7s" d="M-51 63H-137L-213 139H-325"/>
+  </g>
+  <g fill="#092944" stroke="#72ffef" stroke-width="2.5"><circle cx="-226" cy="-111" r="5"/><circle cx="-200" cy="-30" r="5"/><circle cx="-270" r="5"/><circle cx="-219" cy="88" r="5"/><circle cx="-165" cy="34" r="4"/></g>
+ </g>
+</defs>
+<g clip-path="url(#frame)">
+ <rect width="1200" height="310" fill="url(#bg)"/>
+ <ellipse class="aura" cx="926" cy="155" rx="376" ry="298" fill="url(#halo)"/>
+ <rect x="616" width="584" height="310" fill="url(#dots)"/>
+ <g transform="translate(926 155)">
+  <use href="#net"/><use href="#net" transform="rotate(180)"/>
+  <g fill="none" stroke="#68eaff">
+   <circle r="190" opacity=".24"/><circle r="165" stroke-width="8" stroke-dasharray="1.5 7.14" opacity=".44"/>
+   <circle r="142" opacity=".5"/><circle class="orbit" r="142" stroke-width="3" stroke-dasharray="64 159.05" transform="rotate(18)"/>
+   <circle r="120" stroke-dasharray="3 7" opacity=".7"/>
+  </g>
+  <g class="radar" transform="rotate(-28)">
+   <circle r="134" fill="none" stroke="#68f2d6" stroke-width="36" stroke-dasharray="7.1 850" opacity="0.009" transform="rotate(0)"/>
+   <circle r="134" fill="none" stroke="#68f2d6" stroke-width="36" stroke-dasharray="7.1 850" opacity="0.018" transform="rotate(3)"/>
+   <circle r="134" fill="none" stroke="#68f2d6" stroke-width="36" stroke-dasharray="7.1 850" opacity="0.027" transform="rotate(6)"/>
+   <circle r="134" fill="none" stroke="#68f2d6" stroke-width="36" stroke-dasharray="7.1 850" opacity="0.036" transform="rotate(9)"/>
+   <circle r="134" fill="none" stroke="#68f2d6" stroke-width="36" stroke-dasharray="7.1 850" opacity="0.045" transform="rotate(12)"/>
+   <circle r="134" fill="none" stroke="#68f2d6" stroke-width="36" stroke-dasharray="7.1 850" opacity="0.054" transform="rotate(15)"/>
+   <circle r="134" fill="none" stroke="#68f2d6" stroke-width="36" stroke-dasharray="7.1 850" opacity="0.063" transform="rotate(18)"/>
+   <circle r="134" fill="none" stroke="#68f2d6" stroke-width="36" stroke-dasharray="7.1 850" opacity="0.072" transform="rotate(21)"/>
+   <circle r="134" fill="none" stroke="#68f2d6" stroke-width="36" stroke-dasharray="7.1 850" opacity="0.081" transform="rotate(24)"/>
+   <circle r="134" fill="none" stroke="#68f2d6" stroke-width="36" stroke-dasharray="7.1 850" opacity="0.090" transform="rotate(27)"/>
+   <circle r="134" fill="none" stroke="#68f2d6" stroke-width="36" stroke-dasharray="7.1 850" opacity="0.099" transform="rotate(30)"/>
+   <circle r="134" fill="none" stroke="#68f2d6" stroke-width="36" stroke-dasharray="7.1 850" opacity="0.108" transform="rotate(33)"/>
+   <circle r="134" fill="none" stroke="#68f2d6" stroke-width="36" stroke-dasharray="7.1 850" opacity="0.117" transform="rotate(36)"/>
+   <circle r="134" fill="none" stroke="#68f2d6" stroke-width="36" stroke-dasharray="7.1 850" opacity="0.126" transform="rotate(39)"/>
+   <circle r="134" fill="none" stroke="#68f2d6" stroke-width="36" stroke-dasharray="7.1 850" opacity="0.135" transform="rotate(42)"/>
+   <circle r="134" fill="none" stroke="#68f2d6" stroke-width="36" stroke-dasharray="7.1 850" opacity="0.144" transform="rotate(45)"/>
+   <path d="M116 0h39" transform="rotate(48)" stroke="#acfdef" stroke-width="1.8"/>
+   <circle cx="142" r="4" fill="#e3fffa" transform="rotate(48)"/>
+  </g>
+  <path id="shield" d="M0 -103 Q46 -77 88 -72 V-12 Q88 63 0 109 Q-88 63 -88 -12 V-72 Q-46 -77 0 -103Z" fill="url(#glass)" stroke="url(#edge)" stroke-width="4"/>
+  <use href="#shield" transform="scale(.87)" stroke-opacity=".4"/>
+  <path d="M0 -86V91Q75 50 75 -12V-60Q36 -65 0 -86" fill="#030e2c" opacity=".32"/>
+  <path d="M-24 -6V-25a24 24 0 0 1 48 0V-6" fill="none" stroke="#aafff1" stroke-width="10"/>
+  <rect x="-38" y="-13" width="76" height="60" rx="11" fill="url(#edge)"/>
+  <circle cy="11" r="9" fill="#09203e"/><path d="M0 12V29" stroke="#09203e" stroke-width="8" stroke-linecap="round"/>
+ </g>
+ <g font-family="Segoe UI,Arial,sans-serif">
+  <path d="M64 68h41" stroke="#62fadb" stroke-width="5"/>
+  <text x="124" y="77" font-size="26" font-weight="700" letter-spacing="6" fill="#7affde">CYBERSECURITY</text>
+  <text x="58" y="181" font-size="90" font-weight="700" letter-spacing="-3" fill="#f6f9ff">Jainam Shah</text>
+  <text x="64" y="242" font-size="28" fill="#c6dbee">Web Security <tspan fill="#63f5d8"> · </tspan> Log Analysis <tspan fill="#63f5d8"> · </tspan> Detection</text>
+ </g>
+</g>
+</svg>
