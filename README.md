@@ -32,13 +32,6 @@ The original project uses **PostgreSQL**. The local demo uses **SQLite** and run
 
 This Python tool flags missing HTTP security headers during authorized reviews. Its color-coded terminal report helps separate what a server returned from what still needs investigation.
 
-<details>
-<summary><strong>How I read a missing-header finding</strong></summary>
-
-A response without a Content-Security-Policy header tells me which safeguard was absent from that response. It doesn’t tell me whether a script could run. I’d record the observation separately from any confirmed vulnerability.
-
-</details>
-
 <a name="background"></a>
 
 ## <img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/section-icons.svg#school" width="25" height="25" alt=""> Background
