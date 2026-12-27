@@ -1,4 +1,4 @@
-![Jainam Shah · Cybersecurity · Cryptography · Cloud Security](https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/62db0e909ea953d3c27f93cfd09ef26def6c093f/ninety-seconds.svg#identity)
+![Computer Science and Engineering · Jainam Shah · Cybersecurity · Cryptography · Cloud Security](https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/404557871d44c6c00b3fe3ec1159dbea65bdeee7/ninety-seconds.svg#identity)
 
 <a name="about-me"></a>
 
