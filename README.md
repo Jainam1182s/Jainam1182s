@@ -10,28 +10,6 @@ I’m **Jainam Shah**, a Computer Science and Engineering graduate interested in
 
 [<img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/signature-badges.svg#linkedin" alt="LinkedIn" width="124">](https://www.linkedin.com/in/jainamshah1182) [<img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/signature-badges.svg#email" alt="Email" width="124">](mailto:jainam2711s@gmail.com) [<img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/signature-badges.svg#x" alt="X" width="124">](https://x.com/Jainam1182)
 
-<a name="ninety-seconds"></a>
-
-## <img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/section-icons.svg#logs" width="25" height="25" alt=""> Four sign-ins. Ninety seconds.
-
-One account, two IP addresses. My Web Log Analyzer flags a successful sign-in after **three failures** on the same account within a chosen time window.
-
-![Synthetic timeline for user-17. Failed at 09:00:00 and 09:00:30 from 192.0.2.42, then failed at 09:01:00 and succeeded at 09:01:30 from 192.0.2.43 UTC.](https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/ninety-seconds.svg#replay)
-
-**Would the alert still fire if you shortened the window from five minutes to one?**
-
-<details>
-<summary><strong>Reveal the answer and what I’d check next</strong></summary>
-
-**No.** At 09:01:30, the first failure is already 90 seconds old. At most two failures fit inside the last minute. The rule needs three.
-
-The IP address changed before the successful sign-in. That could be as ordinary as switching from Wi-Fi to mobile data. I’d check the session and multi-factor authentication records and confirm the sign-in with the account owner.
-
-</details>
-
-[Replay the synthetic case in the live demo →](https://jainam1182s.github.io/Python-Web-Log-Analyzer/)  
-Choose **SOC Simulation → Mixed sample → Success after failures** and change the window.
-
 <a name="selected-projects"></a>
 
 ## <img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/section-icons.svg#projects" width="25" height="25" alt=""> Selected projects
