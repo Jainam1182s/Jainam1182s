@@ -1,4 +1,4 @@
-![Jainam Shah — Cybersecurity · Web Security, Log Analysis and Detection](https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/a9efac26e0e3a50117d9f04315c9d41b7b55a989/profile-banner.svg)
+![Jainam Shah — Cybersecurity · Web Security, Log Analysis and Detection](https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/4419ee9480967e84e363fcf9c6e7f58fb811dc15/profile-banner.svg)
 
 <a name="about-me"></a>
 
