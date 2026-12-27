@@ -4,7 +4,7 @@
 
 ## <img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/section-icons.svg#about" width="25" height="25" alt=""> About Me
 
-I’m **Jainam Shah**, a Computer Science and Engineering graduate with a focus on cybersecurity. My interests include cryptography, cloud security and secure software development.
+I’m **Jainam Priteshkumar Shah**, a Computer Science and Engineering graduate with a focus on cybersecurity. My interests include cryptography, cloud security and secure software development.
 
 I build tools in **Python** and use **SQL** to analyze security logs. My recent work helps developers and analysts trace alerts back to the events that triggered them.
 
