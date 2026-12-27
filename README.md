@@ -4,9 +4,9 @@
 
 ## <img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/section-icons.svg#about" width="25" height="25" alt=""> About Me
 
-I’m **Jainam Shah**, a Computer Science and Engineering graduate interested in cybersecurity, cryptography and cloud security. I use **Python** and **SQL** to investigate a question I keep coming back to.
+I’m **Jainam Shah**, a Computer Science and Engineering graduate with a focus on cybersecurity. My interests include cryptography, cloud security and secure software development.
 
-**When does a small change in the evidence change the conclusion?**
+I build tools in **Python** and use **SQL** to analyze security logs. My recent work helps developers and analysts trace alerts back to the events that triggered them.
 
 [<img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/signature-badges.svg#linkedin" alt="LinkedIn" width="124">](https://www.linkedin.com/in/jainamshah1182) [<img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/signature-badges.svg#email" alt="Email" width="124">](mailto:jainam2711s@gmail.com) [<img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/signature-badges.svg#x" alt="X" width="124">](https://x.com/Jainam1182)
 
