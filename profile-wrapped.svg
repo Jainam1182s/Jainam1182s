@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310">
+<title>Jainam Shah · Cybersecurity</title>
+<style>
+.panel{display:none;font-family:'Segoe UI',Arial,sans-serif;font-weight:700}.panel:target{display:inline}
+@keyframes ribbon{to{stroke-dashoffset:-320}}
+@keyframes loop{to{stroke-dashoffset:-1000}}
+@keyframes revolve{to{transform:rotate(360deg)}}
+@keyframes bounce{50%{transform:scaleY(.28)}}
+@keyframes drift{50%{transform:translateY(-13px)}}
+@media (prefers-reduced-motion:no-preference){
+.band{animation:ribbon 9s linear infinite}.reverse{animation-direction:reverse;animation-duration:13s}
+.rim{animation:loop 12s linear infinite}.spin{animation:revolve 32s linear infinite}.counter{animation:revolve 23s linear infinite reverse}
+.level{animation:bounce 3s infinite ease-in-out;transform-origin:0 112px}.lift{animation:drift 4s ease-in-out infinite}
+}
+</style>
+<defs>
+ <linearGradient id="edge" x2=".8" y2="1"><stop stop-color="#caffff"/><stop offset=".44" stop-color="#54ffda"/><stop offset="1" stop-color="#4999ff"/></linearGradient>
+ <linearGradient id="glass" x2=".35" y2="1"><stop stop-color="#145a77"/><stop offset="1" stop-color="#071832"/></linearGradient>
+<clipPath id="wrapFrame"><rect width="1200" height="310" rx="32"/></clipPath>
+</defs>
+<g id="cover" class="panel" clip-path="url(#wrapFrame)">
+<rect width="1200" height="310" fill="#100d29"/>
+<path d="M545 382C815 262 543 -160 1010 32S1240 438 1090 331" stroke="#995dff" stroke-width="102" fill="none"/>
+<path class="band" d="M545 382C815 262 543 -160 1010 32S1240 438 1090 331" stroke="#ff8dd2" stroke-width="102" stroke-dasharray="12 28" fill="none"/>
+<g transform="translate(946 155)"><g class="spin" fill="#72ffda"><ellipse rx="21" ry="72" cy="-154" transform="rotate(0)"/><ellipse rx="21" ry="72" cy="-154" transform="rotate(20)"/><ellipse rx="21" ry="72" cy="-154" transform="rotate(40)"/><ellipse rx="21" ry="72" cy="-154" transform="rotate(60)"/><ellipse rx="21" ry="72" cy="-154" transform="rotate(80)"/><ellipse rx="21" ry="72" cy="-154" transform="rotate(100)"/><ellipse rx="21" ry="72" cy="-154" transform="rotate(120)"/><ellipse rx="21" ry="72" cy="-154" transform="rotate(140)"/><ellipse rx="21" ry="72" cy="-154" transform="rotate(160)"/><ellipse rx="21" ry="72" cy="-154" transform="rotate(180)"/><ellipse rx="21" ry="72" cy="-154" transform="rotate(200)"/><ellipse rx="21" ry="72" cy="-154" transform="rotate(220)"/><ellipse rx="21" ry="72" cy="-154" transform="rotate(240)"/><ellipse rx="21" ry="72" cy="-154" transform="rotate(260)"/><ellipse rx="21" ry="72" cy="-154" transform="rotate(280)"/><ellipse rx="21" ry="72" cy="-154" transform="rotate(300)"/><ellipse rx="21" ry="72" cy="-154" transform="rotate(320)"/><ellipse rx="21" ry="72" cy="-154" transform="rotate(340)"/></g><circle r="137" fill="#09162f"/><circle r="124" fill="none" class="counter" stroke="#dbff56" stroke-width="5" stroke-dasharray="36 29"/>
+<path id="shield" d="M0 -103 Q46 -77 88 -72 V-12 Q88 63 0 109 Q-88 63 -88 -12 V-72 Q-46 -77 0 -103Z" fill="url(#glass)" stroke="url(#edge)" stroke-width="5"/>
+  <use href="#shield" transform="scale(.87)" stroke-opacity=".4"/>
+  <path d="M0 -86V91Q75 50 75 -12V-60Q36 -65 0 -86" fill="#030e2c" opacity=".32"/>
+  <path d="M-24 -6V-25a24 24 0 0 1 48 0V-6" fill="none" stroke="#aafff1" stroke-width="10"/>
+  <rect x="-38" y="-13" width="76" height="60" rx="11" fill="url(#edge)"/>
+  <circle cy="11" r="9" fill="#09203e"/><path d="M0 12V29" stroke="#09203e" stroke-width="8" stroke-linecap="round"/>
+ </g>
+ 
+<text x="52" y="72" fill="#dcff58" font-size="28" letter-spacing="6">CYBERSECURITY</text>
+<text x="46" y="184" font-weight="900" font-size="100" letter-spacing="-5" fill="white">Jainam Shah</text>
+<text x="52" y="246" font-size="28" fill="#97ffe3">Web Security  ·  Log Analysis  ·  Detection</text>
+<rect x="3" y="3" width="1194" height="304" rx="29" fill="none" stroke="#dfff62" stroke-width="5" stroke-linecap="round" pathLength="1000" stroke-dasharray="63 437" class="rim" style="animation-delay:-0s"/></g>
+<g id="recap" class="panel" fill="#151030">
+<rect width="388" height="310" rx="32" fill="#dfff62"/>
+<rect x="406" width="388" height="310" rx="32" fill="#5934c5"/>
+<rect x="812" width="388" height="310" rx="32" fill="#73f8d9"/>
+<g transform="translate(297 82)"><g class="spin" fill="#6538ce"><rect x="-9" y="-60" width="18" height="40" rx="9" transform="rotate(0)"/><rect x="-9" y="-60" width="18" height="40" rx="9" transform="rotate(30)"/><rect x="-9" y="-60" width="18" height="40" rx="9" transform="rotate(60)"/><rect x="-9" y="-60" width="18" height="40" rx="9" transform="rotate(90)"/><rect x="-9" y="-60" width="18" height="40" rx="9" transform="rotate(120)"/><rect x="-9" y="-60" width="18" height="40" rx="9" transform="rotate(150)"/><rect x="-9" y="-60" width="18" height="40" rx="9" transform="rotate(180)"/><rect x="-9" y="-60" width="18" height="40" rx="9" transform="rotate(210)"/><rect x="-9" y="-60" width="18" height="40" rx="9" transform="rotate(240)"/><rect x="-9" y="-60" width="18" height="40" rx="9" transform="rotate(270)"/><rect x="-9" y="-60" width="18" height="40" rx="9" transform="rotate(300)"/><rect x="-9" y="-60" width="18" height="40" rx="9" transform="rotate(330)"/></g></g>
+<text x="28" y="190" font-size="153" letter-spacing="-8" font-weight="900">02</text><text x="34" y="263" font-size="37">Security projects</text>
+<g transform="translate(406)" fill="white"><g fill="#ff9bdb"><rect class="level" x="205" y="62" width="12" height="50" rx="6" style="animation-delay:-0s"/><rect class="level" x="223" y="31" width="12" height="81" rx="6" style="animation-delay:-0.32s"/><rect class="level" x="241" y="54" width="12" height="58" rx="6" style="animation-delay:-0.64s"/><rect class="level" x="259" y="22" width="12" height="90" rx="6" style="animation-delay:-0.96s"/><rect class="level" x="277" y="38" width="12" height="74" rx="6" style="animation-delay:-1.28s"/><rect class="level" x="295" y="77" width="12" height="35" rx="6" style="animation-delay:-1.6s"/><rect class="level" x="313" y="55" width="12" height="57" rx="6" style="animation-delay:-1.92s"/><rect class="level" x="331" y="27" width="12" height="85" rx="6" style="animation-delay:-2.24s"/><rect class="level" x="349" y="61" width="12" height="51" rx="6" style="animation-delay:-2.56s"/></g><text x="23" y="190" font-size="153" letter-spacing="-8" font-weight="900">40</text><text x="32" y="263" font-size="37">Local checks</text></g>
+<g transform="translate(812)"><g fill="#151030" class="lift"><path d="M222 49h112v27h-112z M222 87h77v27h-77z M222 125h43v27h-43z"/></g><text x="26" y="190" font-size="153" letter-spacing="-8" font-weight="900">03</text><text x="33" y="263" font-size="37">Export formats</text></g>
+<rect x="3" y="3" width="382" height="304" rx="29" fill="none" stroke="#8040d6" stroke-width="5" stroke-linecap="round" pathLength="1000" stroke-dasharray="63 437" class="rim" style="animation-delay:-0s"/><rect x="409" y="3" width="382" height="304" rx="29" fill="none" stroke="#ff9bdb" stroke-width="5" stroke-linecap="round" pathLength="1000" stroke-dasharray="63 437" class="rim" style="animation-delay:-2s"/><rect x="815" y="3" width="382" height="304" rx="29" fill="none" stroke="#522ca5" stroke-width="5" stroke-linecap="round" pathLength="1000" stroke-dasharray="63 437" class="rim" style="animation-delay:-4s"/></g>
+</svg>
