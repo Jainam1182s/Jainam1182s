@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="34" viewBox="0 0 148 34">
+<style>
+.item{display:none}.item:target{display:inline}
+.label{font:600 13px 'Segoe UI',Arial,sans-serif;fill:#eef6ff}
+.tile{fill:currentColor}.edge{stroke:white;stroke-opacity:.18;fill:none}.signal{stroke:white}
+#demo .base{fill:#065e56}#demo .tile{fill:#078775}
+.signal{fill:none;stroke:#a5deff;stroke-width:1.6;stroke-linecap:round;stroke-dasharray:25 150;stroke-dashoffset:30}
+#demo .signal{stroke:#caffed}
+@keyframes trace{0%{stroke-dashoffset:30;opacity:0}8%{opacity:.85}43%{opacity:.85}53%,100%{stroke-dashoffset:-145;opacity:0}}
+@media(prefers-reduced-motion:no-preference){.signal{animation:trace 7s ease-in-out infinite}}
+</style>
+<g class="item" id="linkedin" color="#1766aa">
+<rect class="base" width="148" height="34" rx="7" fill="#101e30"/><rect width="148" height="34" rx="7" fill="currentColor" opacity=".22"/>
+<path class="tile" d="M7 0H34V34H7Q0 34 0 27V7Q0 0 7 0Z"/><rect class="edge" x=".5" y=".5" width="147" height="33" rx="6.5"/>
+<text x="17" y="24" fill="#ffffff" font-family="Arial" font-size="21" font-weight="bold" text-anchor="middle">in</text>
+<text class="label" x="91" y="22" text-anchor="middle">LinkedIn</text>
+<path class="signal" d="M35 32.6H141" style="animation-delay:-0.00s"/></g>
+<g class="item" id="email" color="#9e3f54">
+<rect class="base" width="148" height="34" rx="7" fill="#101e30"/><rect width="148" height="34" rx="7" fill="currentColor" opacity=".22"/>
+<path class="tile" d="M7 0H34V34H7Q0 34 0 27V7Q0 0 7 0Z"/><rect class="edge" x=".5" y=".5" width="147" height="33" rx="6.5"/>
+<path d="M1 4H23V20H1ZM1 5L12 14 23 5" transform="translate(8 8) scale(.75)" stroke="#ffffff" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.1"/>
+<text class="label" x="91" y="22" text-anchor="middle">Email</text>
+<path class="signal" d="M35 32.6H141" style="animation-delay:-0.83s"/></g>
+<g class="item" id="x" color="#39465a">
+<rect class="base" width="148" height="34" rx="7" fill="#101e30"/><rect width="148" height="34" rx="7" fill="currentColor" opacity=".22"/>
+<path class="tile" d="M7 0H34V34H7Q0 34 0 27V7Q0 0 7 0Z"/><rect class="edge" x=".5" y=".5" width="147" height="33" rx="6.5"/>
+<path d="M3 2H9L21 22H15ZM21 2L14 10M10 14L3 22" transform="translate(8 8) scale(.75)" stroke="#ffffff" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.1"/>
+<text class="label" x="91" y="22" text-anchor="middle">X profile</text>
+<path class="signal" d="M35 32.6H141" style="animation-delay:-1.66s"/></g>
+<g class="item" id="repo" color="#35557d">
+<rect class="base" width="148" height="34" rx="7" fill="#101e30"/><rect width="148" height="34" rx="7" fill="currentColor" opacity=".22"/>
+<path class="tile" d="M7 0H34V34H7Q0 34 0 27V7Q0 0 7 0Z"/><rect class="edge" x=".5" y=".5" width="147" height="33" rx="6.5"/>
+<path d="M6 3H20V21H6Q3 21 3 18V6Q3 3 6 3ZM3 18Q3 15 6 15H20M8 7H15M8 11H12" transform="translate(8 8) scale(.75)" stroke="#ffffff" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.1"/>
+<text class="label" x="91" y="22" text-anchor="middle">View repository</text>
+<path class="signal" d="M35 32.6H141" style="animation-delay:-2.49s"/></g>
+<g class="item" id="demo" color="#087b68">
+<rect class="base" width="148" height="34" rx="7" fill="#101e30"/><rect width="148" height="34" rx="7" fill="currentColor" opacity=".22"/>
+<path class="tile" d="M7 0H34V34H7Q0 34 0 27V7Q0 0 7 0Z"/><rect class="edge" x=".5" y=".5" width="147" height="33" rx="6.5"/>
+<path d="M5 3L21 12 5 21Z" transform="translate(8 8) scale(.75)" stroke="#ffffff" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.1"/>
+<text class="label" x="91" y="22" text-anchor="middle">Live demo</text>
+<path class="signal" d="M35 32.6H141" style="animation-delay:-3.32s"/></g>
+<g class="item" id="kpgu" color="#63559b">
+<rect class="base" width="148" height="34" rx="7" fill="#101e30"/><rect width="148" height="34" rx="7" fill="currentColor" opacity=".22"/>
+<path class="tile" d="M7 0H34V34H7Q0 34 0 27V7Q0 0 7 0Z"/><rect class="edge" x=".5" y=".5" width="147" height="33" rx="6.5"/>
+<path d="M1 9L12 4 23 9 12 14ZM5 12V17Q12 22 19 17V12M22 10V17" transform="translate(8 8) scale(.75)" stroke="#ffffff" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.1"/>
+<text class="label" x="91" y="22" text-anchor="middle">KPGU website</text>
+<path class="signal" d="M35 32.6H141" style="animation-delay:-4.15s"/></g>
+<g class="item" id="python" color="#2e6798">
+<rect class="base" width="148" height="34" rx="7" fill="#101e30"/><rect width="148" height="34" rx="7" fill="currentColor" opacity=".22"/>
+<path class="tile" d="M7 0H34V34H7Q0 34 0 27V7Q0 0 7 0Z"/><rect class="edge" x=".5" y=".5" width="147" height="33" rx="6.5"/>
+<path d="M8 6V3Q8 1 11 1H14Q17 1 17 4V10Q17 12 14 12H9Q6 12 6 15V18H4Q1 18 1 14V10Q1 7 4 7H12M16 18V21Q16 23 13 23H10Q7 23 7 20V17H12M18 6H20Q23 6 23 10V14Q23 17 20 17H16M11 4h.2M13 20h.2" transform="translate(8 8) scale(.75)" stroke="#ffffff" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.1"/>
+<text class="label" x="91" y="22" text-anchor="middle">Python</text>
+<path class="signal" d="M35 32.6H141" style="animation-delay:-4.98s"/></g>
+<g class="item" id="sql" color="#6c5099">
+<rect class="base" width="148" height="34" rx="7" fill="#101e30"/><rect width="148" height="34" rx="7" fill="currentColor" opacity=".22"/>
+<path class="tile" d="M7 0H34V34H7Q0 34 0 27V7Q0 0 7 0Z"/><rect class="edge" x=".5" y=".5" width="147" height="33" rx="6.5"/>
+<path d="M3 6C3 1 21 1 21 6S3 11 3 6V18C3 23 21 23 21 18V6M3 12C3 17 21 17 21 12" transform="translate(8 8) scale(.75)" stroke="#ffffff" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.1"/>
+<text class="label" x="91" y="22" text-anchor="middle">SQL</text>
+<path class="signal" d="M35 32.6H141" style="animation-delay:-5.81s"/></g>
+<g class="item" id="streamlit" color="#a63f52">
+<rect class="base" width="148" height="34" rx="7" fill="#101e30"/><rect width="148" height="34" rx="7" fill="currentColor" opacity=".22"/>
+<path class="tile" d="M7 0H34V34H7Q0 34 0 27V7Q0 0 7 0Z"/><rect class="edge" x=".5" y=".5" width="147" height="33" rx="6.5"/>
+<path d="M1 6L6 19H18L23 6 12 13ZM7 9L12 3 17 9" transform="translate(8 8) scale(.75)" stroke="#ffffff" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.1"/>
+<text class="label" x="91" y="22" text-anchor="middle">Streamlit</text>
+<path class="signal" d="M35 32.6H141" style="animation-delay:-0.64s"/></g>
+<g class="item" id="postgres" color="#3c6799">
+<rect class="base" width="148" height="34" rx="7" fill="#101e30"/><rect width="148" height="34" rx="7" fill="currentColor" opacity=".22"/>
+<path class="tile" d="M7 0H34V34H7Q0 34 0 27V7Q0 0 7 0Z"/><rect class="edge" x=".5" y=".5" width="147" height="33" rx="6.5"/>
+<path d="M3 6C3 1 21 1 21 6S3 11 3 6V18C3 23 21 23 21 18V6M3 12C3 17 21 17 21 12" transform="translate(8 8) scale(.75)" stroke="#ffffff" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.1"/>
+<text class="label" x="91" y="22" text-anchor="middle">PostgreSQL</text>
+<path class="signal" d="M35 32.6H141" style="animation-delay:-1.47s"/></g>
+<g class="item" id="sqlite" color="#0c7284">
+<rect class="base" width="148" height="34" rx="7" fill="#101e30"/><rect width="148" height="34" rx="7" fill="currentColor" opacity=".22"/>
+<path class="tile" d="M7 0H34V34H7Q0 34 0 27V7Q0 0 7 0Z"/><rect class="edge" x=".5" y=".5" width="147" height="33" rx="6.5"/>
+<path d="M3 6C3 1 21 1 21 6S3 11 3 6V18C3 23 21 23 21 18V6M3 12C3 17 21 17 21 12" transform="translate(8 8) scale(.75)" stroke="#ffffff" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.1"/>
+<text class="label" x="91" y="22" text-anchor="middle">SQLite</text>
+<path class="signal" d="M35 32.6H141" style="animation-delay:-2.30s"/></g>
+<g class="item" id="mysql" color="#246779">
+<rect class="base" width="148" height="34" rx="7" fill="#101e30"/><rect width="148" height="34" rx="7" fill="currentColor" opacity=".22"/>
+<path class="tile" d="M7 0H34V34H7Q0 34 0 27V7Q0 0 7 0Z"/><rect class="edge" x=".5" y=".5" width="147" height="33" rx="6.5"/>
+<path d="M3 6C3 1 21 1 21 6S3 11 3 6V18C3 23 21 23 21 18V6M3 12C3 17 21 17 21 12" transform="translate(8 8) scale(.75)" stroke="#ffffff" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.1"/>
+<text class="label" x="91" y="22" text-anchor="middle">MySQL</text>
+<path class="signal" d="M35 32.6H141" style="animation-delay:-3.13s"/></g>
+<g class="item" id="cloud" color="#3c60a7">
+<rect class="base" width="148" height="34" rx="7" fill="#101e30"/><rect width="148" height="34" rx="7" fill="currentColor" opacity=".22"/>
+<path class="tile" d="M7 0H34V34H7Q0 34 0 27V7Q0 0 7 0Z"/><rect class="edge" x=".5" y=".5" width="147" height="33" rx="6.5"/>
+<path d="M7 19H18A5 5 0 0 0 18 9A7 7 0 0 0 5 10A4.6 4.6 0 0 0 7 19Z" transform="translate(8 8) scale(.75)" stroke="#ffffff" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.1"/>
+<text class="label" x="91" y="22" text-anchor="middle">Google Cloud</text>
+<path class="signal" d="M35 32.6H141" style="animation-delay:-3.96s"/></g>
+</svg>
