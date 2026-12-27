@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="56" viewBox="0 0 620 56">
+<style>
+.item{display:none}.item:target{display:inline}
+.symbol{stroke:#59eadb;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;fill:none}
+@keyframes type{50%{opacity:.05}}.blink{animation:type 2.2s ease-in-out infinite}
+@keyframes lift{50%{transform:translateY(-2.6px)}}.float{animation:lift 3.6s ease-in-out infinite}
+@keyframes rise{50%{transform:scaleY(.45)}}.bar{transform-origin:16px 21px;animation:rise 2.8s ease-in-out infinite}.b{animation-delay:-1s}.c{animation-delay:-2s}
+@keyframes draw{0%,12%{stroke-dashoffset:19}52%,100%{stroke-dashoffset:0}}.check{stroke-dasharray:19;animation:draw 4.8s ease-in-out infinite}
+@keyframes turn{to{transform:rotate(360deg)}}.gear{transform-origin:16px 16px;animation:turn 20s linear infinite}
+@keyframes wrap{to{stroke-dashoffset:-1000}}.runner{animation:wrap 11s linear infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g class="item" id="about">
+<rect width="620" height="56" rx="15" fill="#14122f"/>
+<rect x="1.5" y="1.5" width="617" height="53" rx="14" stroke="#7cfada" stroke-opacity=".38" fill="none" stroke-width="2"/>
+<rect class="runner" x="1.5" y="1.5" width="617" height="53" rx="14" pathLength="1000" stroke="#7cfada" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="83 417" style="animation-delay:-0s"/>
+<g class="symbol" style="stroke:#7cfada" transform="translate(15 12)"><path d="M7 10l7 6-7 6"/><path class="blink" d="M17 23h9" stroke="white"/></g>
+<text x="61" y="36" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" fill="#fff">About Me</text>
+<path d="M493 42l16-28m1 28 16-28m1 28 16-28m1 28 16-28" stroke="#7cfada" stroke-width="8" opacity=".5"/>
+<text x="571" y="35" font-size="20" font-family="monospace" font-weight="bold" fill="#7cfada">01</text></g>
+<g class="item" id="projects">
+<rect width="620" height="56" rx="15" fill="#14122f"/>
+<rect x="1.5" y="1.5" width="617" height="53" rx="14" stroke="#dcff57" stroke-opacity=".38" fill="none" stroke-width="2"/>
+<rect class="runner" x="1.5" y="1.5" width="617" height="53" rx="14" pathLength="1000" stroke="#dcff57" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="83 417" style="animation-delay:-1.7s"/>
+<g class="symbol" style="stroke:#dcff57" transform="translate(15 12)"><path d="M4 24V7h9l3 4h12v13Z"/><path class="float" fill="#14657b" d="M4 25l3-11h23l-3 11Z"/></g>
+<text x="61" y="36" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" fill="#fff">Selected projects</text>
+<path d="M493 42l16-28m1 28 16-28m1 28 16-28m1 28 16-28" stroke="#dcff57" stroke-width="8" opacity=".5"/>
+<text x="571" y="35" font-size="20" font-family="monospace" font-weight="bold" fill="#dcff57">02</text></g>
+<g class="item" id="logs">
+<rect width="620" height="56" rx="15" fill="#14122f"/>
+<rect x="1.5" y="1.5" width="617" height="53" rx="14" stroke="#ff94d3" stroke-opacity=".38" fill="none" stroke-width="2"/>
+<rect class="runner" x="1.5" y="1.5" width="617" height="53" rx="14" pathLength="1000" stroke="#ff94d3" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="83 417" style="animation-delay:-3.4s"/>
+<g class="symbol" style="stroke:#ff94d3" transform="translate(15 12)"><path d="M5 5v22h23"/><g stroke-width="4"><path class="bar" d="M11 21v-6"/><path class="bar b" d="M18 21V8"/><path class="bar c" d="M25 21v-9"/></g></g>
+<text x="61" y="36" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" fill="#fff">Web Log Analyzer</text>
+<path d="M493 42l16-28m1 28 16-28m1 28 16-28m1 28 16-28" stroke="#ff94d3" stroke-width="8" opacity=".5"/>
+<text x="571" y="35" font-size="20" font-family="monospace" font-weight="bold" fill="#ff94d3">03</text></g>
+<g class="item" id="shield">
+<rect width="620" height="56" rx="15" fill="#14122f"/>
+<rect x="1.5" y="1.5" width="617" height="53" rx="14" stroke="#9ef7ff" stroke-opacity=".38" fill="none" stroke-width="2"/>
+<rect class="runner" x="1.5" y="1.5" width="617" height="53" rx="14" pathLength="1000" stroke="#9ef7ff" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="83 417" style="animation-delay:-5.1s"/>
+<g class="symbol" style="stroke:#9ef7ff" transform="translate(15 12)"><path d="M16 3l11 5v8q0 8-11 13Q5 24 5 16V8Z"/><path class="check" stroke="#88ffde" d="M10 16l4 4 8-9"/></g>
+<text x="61" y="36" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" fill="#fff">Web Vulnerability Scanner</text>
+<path d="M493 42l16-28m1 28 16-28m1 28 16-28m1 28 16-28" stroke="#9ef7ff" stroke-width="8" opacity=".5"/>
+<text x="571" y="35" font-size="20" font-family="monospace" font-weight="bold" fill="#9ef7ff">04</text></g>
+<g class="item" id="school">
+<rect width="620" height="56" rx="15" fill="#14122f"/>
+<rect x="1.5" y="1.5" width="617" height="53" rx="14" stroke="#dda6ff" stroke-opacity=".38" fill="none" stroke-width="2"/>
+<rect class="runner" x="1.5" y="1.5" width="617" height="53" rx="14" pathLength="1000" stroke="#dda6ff" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="83 417" style="animation-delay:-6.8s"/>
+<g class="symbol" style="stroke:#dda6ff" transform="translate(15 12)"><g class="float"><path d="M2 12l14-7 14 7-14 7Z M8 16v6q8 6 16 0v-6M29 13v8"/></g></g>
+<text x="61" y="36" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" fill="#fff">Background</text>
+<path d="M493 42l16-28m1 28 16-28m1 28 16-28m1 28 16-28" stroke="#dda6ff" stroke-width="8" opacity=".5"/>
+<text x="571" y="35" font-size="20" font-family="monospace" font-weight="bold" fill="#dda6ff">05</text></g>
+<g class="item" id="tools">
+<rect width="620" height="56" rx="15" fill="#14122f"/>
+<rect x="1.5" y="1.5" width="617" height="53" rx="14" stroke="#dcff57" stroke-opacity=".38" fill="none" stroke-width="2"/>
+<rect class="runner" x="1.5" y="1.5" width="617" height="53" rx="14" pathLength="1000" stroke="#dcff57" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="83 417" style="animation-delay:-8.5s"/>
+<g class="symbol" style="stroke:#dcff57" transform="translate(15 12)"><g class="gear"><circle cx="16" cy="16" r="8"/><circle cx="16" cy="16" r="3"/><path stroke-width="4" d="M16 4v3m0 18v3M4 16h3m18 0h3M7.5 7.5l2 2m13 13 2 2m-17 0 2-2m13-13 2-2"/></g></g>
+<text x="61" y="36" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" fill="#fff">Tools I use</text>
+<path d="M493 42l16-28m1 28 16-28m1 28 16-28m1 28 16-28" stroke="#dcff57" stroke-width="8" opacity=".5"/>
+<text x="571" y="35" font-size="20" font-family="monospace" font-weight="bold" fill="#dcff57">06</text></g>
+</svg>
