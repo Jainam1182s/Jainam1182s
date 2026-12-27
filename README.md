@@ -36,7 +36,7 @@ This Python tool flags missing HTTP security headers during authorized reviews. 
 
 ## <img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/section-icons.svg#school" width="25" height="25" alt=""> Background
 
-**Computer Engineering Graduate**  
+**Computer Science and Engineering Graduate**  
 Drs. Kiran & Pallavi Patel Global University · Vadodara, Gujarat, India
 
 [<img src="https://raw.githubusercontent.com/Jainam1182s/Jainam1182s/main/signature-badges.svg#kpgu" alt="Visit the KPGU website" width="148">](https://www.kpgu.ac.in/)
