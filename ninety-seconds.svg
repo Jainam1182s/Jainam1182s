@@ -10,7 +10,7 @@ svg{font-family:'Segoe UI',Arial,sans-serif}.mono{font-family:Consolas,monospace
 <defs><linearGradient id="ink"><stop stop-color="#091424"/><stop offset="1" stop-color="#0d3042"/></linearGradient><clipPath id="frame"><rect width="1000" height="250" rx="19"/></clipPath><linearGradient id="beam"><stop stop-color="#73ffda" stop-opacity="0"/><stop offset=".5" stop-color="#adffec"/><stop offset="1" stop-color="#73ffda" stop-opacity="0"/></linearGradient></defs>
 <rect width="1000" height="250" rx="19" fill="url(#ink)"/>
 <g id="identity" class="panel" clip-path="url(#frame)">
-<text x="49" y="56" fill="#80e6d6" font-size="21" letter-spacing="5" font-weight="700">CYBERSECURITY</text>
+<text x="49" y="56" fill="#80e6d6" font-size="21" letter-spacing="2" font-weight="700">COMPUTER SCIENCE AND ENGINEERING</text>
 <text x="44" y="149" font-size="83" font-weight="700" fill="#f6faff" letter-spacing="-3">Jainam Shah</text>
 <text x="49" y="207" fill="#c8dcef" font-size="24">Cybersecurity · Cryptography · Cloud Security</text>
 <g transform="translate(794 141) rotate(27)" fill="none" stroke-width="3.1" stroke-linecap="round"><path d="M-12 7.68 V0 A12 12 0 0 1 12 0 Q12 10.44 48 15.36" stroke="#85f4e4" opacity="1.00" pathLength="100" stroke-dasharray="28 2 68 2" stroke-dashoffset="0"/>
